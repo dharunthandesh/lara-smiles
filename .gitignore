@@ -1,0 +1,10 @@
+pvm_dental/
+*.py
+*.json
+.git/
+.vscode/
+.idea/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
